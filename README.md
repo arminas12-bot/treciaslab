@@ -337,7 +337,9 @@ Visą programą sudaro 9 skirtingi .cpp ir .h failai: failai.cpp, failai.h, myli
 5.	Spauskite „Next“
 6.	Spauskite „Install“
 7.	Programa įdiegta outpute aplanke. Spustelėkite „Finish“
-8.	Suraskite, kur yra Jūsų StudentuPrograma, spauskite ant jo dešiniu pelės klavišu, tuomet pasirinkite Properties (alt+enter), tuomet viršuje pasirinkite Compatibility ir galiausiai uždėkite varnelę ant „Run this program as an administrator“. Viskas! Leiskite programą sėkmingai.
+8.	Suraskite, kur yra Jūsų StudentuPrograma, spauskite ant jo dešiniu pelės klavišu, tuomet pasirinkite Properties (alt+enter), tuomet viršuje pasirinkite Compatibility ir galiausiai uždėkite varnelę ant „Run this program as an administrator“, sekantis žingsnis - Apply ir galiausiai - Ok. Viskas! Leiskite programą sėkmingai.
+
+<img width="405" height="566" alt="image" src="https://github.com/user-attachments/assets/5b011a53-d68f-4c19-880c-fa937483864c" />
 
 ## Programos paleidimas
 Galimi du variantai:
