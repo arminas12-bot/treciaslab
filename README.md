@@ -321,3 +321,33 @@ b) Tuomet konsolėje nueikite į aplanką, kuriame yra projekto dokumentacija (D
 
 c) Tada veskite: start html\index.html ir būsite nukreiptas į dokumentacijos puslapį sėkmingai!
 <img width="419" height="737" alt="image" src="https://github.com/user-attachments/assets/510191f2-be2f-47cd-9eae-7c8bf7f42d2f" />
+
+
+## V3.0 VERSIJA
+Kaip ir anksčiau, programa yra sukurta taip, jog naudotojas galėtų pasirinkti, ar nori dirbti su vector, ar su list tipo konteineriais. Iš esmės programos veikimas nėra pasikeitęs: naudotojas pasirenka ar dirbti su vector, ar su list, tuomet turi pasirinkimąar duomenis nori vesti pats, ar nuskaityti iš pasirinkto failo, o gal generuoti. Atitinkamai pagal pasirinkimą, programa veikia taip, kad arba duomenis nuskaito iš failo, arba dirba su ranka įvestais. Galiausiai naudotojas pasirenka norimą rūšiavimo būdą (vardai, pavardės, vidurkiai) bei ką nori sužinoti – vidurkį, medianą ar abu. Visi rezultatai vus apdorojami pagal pasirinktą norimą strategiją iš 3 galimų bei išvesti į rezultatų failus.
+Visą programą sudaro 9 skirtingi .cpp ir .h failai: failai.cpp, failai.h, mylib.cpp, mylib.h, studentas.cpp, studentas.h, skaidymas.cpp, skaidymas.h ir main.cpp. Taip pat atsirado ir script.iss, kuris buvo naudojamas .exe failo kurimui.
+
+## Naudojimosi instrukcija
+## Programos diegimas
+
+1.	Atsisiųskite visus failus, esančius trečio lab. repozitorijoje
+2.	Sukompiliuokite (spauskite run) ir sekite žemiau esančius žingsnius
+3.	Programos paleidimas: du kartus spustelėkite diegimo failą setup.exe
+4.	Jeigo norite susikurkite desktop‘o shortcutą
+5.	Spauskite „Next“
+6.	Spauskite „Install“
+7.	Programa įdiegta outpute aplanke. Spustelėkite „Finish“
+8.	Suraskite, kur yra Jūsų StudentuPrograma, spauskite ant jo dešiniu pelės klavišu, tuomet pasirinkite Properties (alt+enter), tuomet viršuje pasirinkite Compatibility ir galiausiai uždėkite varnelę ant „Run this program as an administrator“. Viskas! Leiskite programą sėkmingai.
+
+## Programos paleidimas
+Galimi du variantai:
+1.	Per Start meniu: eikite į START menu ir įveskite „StudentuPrograma“
+2.	Per dabalaukį: spustelėkite darbalaukyje esančią piktogramą
+
+## Programos pašalinimas
+Norėdami programą pašalinti:
+1.	Eikite į SETTINGS
+2.	Susiraskite „Programos” arba angl. „Apps”
+3.	Ieškokite „StudentuPrograma version 1.0”
+4.	Spustelėkite 3 taškiukus dešinėje ir tuomet „Uninstall”. Šalinimas sėkmingas!
+
